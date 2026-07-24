@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-clinic-navy: #1E3A8A;
+  --color-clinic-cyan: #E0F2FE;
+  --color-clinic-turquoise: #06B6D4;
+  --color-clinic-slate: #334155;
+  --color-clinic-light: #F8FAFC;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #334155; /* Slate Gray for text */
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  @apply antialiased selection:bg-clinic-turquoise selection:text-white;
+}
+
+/* Micro-animations and utilities */
+.glass-effect {
+  @apply bg-white/80 backdrop-blur-md border border-white/20;
+}
+
+.hover-lift {
+  @apply transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg;
+}
+
+.section-padding {
+  @apply py-16 md:py-24;
+}
+
+.heading-primary {
+  @apply text-4xl md:text-5xl font-bold text-clinic-navy tracking-tight;
+}
+
+.heading-secondary {
+  @apply text-3xl md:text-4xl font-bold text-clinic-navy;
+}
