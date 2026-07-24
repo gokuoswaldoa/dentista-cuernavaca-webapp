@@ -93,7 +93,7 @@ export default function Home() {
               { title: "Implantes Dentales", img: "/dent9.webp", desc: "Recupera la funcionalidad y estética de tus dientes perdidos." },
               { title: "Odontología General", img: "/Odontologia.webp", desc: "Prevención, limpieza y cuidado integral de tu salud bucal." },
               { title: "Diseño de Sonrisa", img: "/importancia-dentista.webp", desc: "Mejora la estética de tus dientes con carillas y blanqueamiento." },
-              { title: "Odontopediatría", img: "/#dentalschool #doctor #dentalcare #work_.webp", desc: "Cuidado especializado y gentil para los más pequeños de casa." },
+              { title: "Odontopediatría", img: "/odontopediatria.webp", desc: "Cuidado especializado y gentil para los más pequeños de casa." },
             ].map((servicio, idx) => (
               <div key={idx} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
                 <div className="relative h-48 overflow-hidden bg-gray-100">
