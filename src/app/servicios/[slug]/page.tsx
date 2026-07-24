@@ -3,10 +3,10 @@ import Link from "next/link";
 
 export default async function Servicio({ params }: { params: Promise<{ slug: string }> }) {
   const resolvedParams = await params;
-  
+
   // Format slug to title (e.g. "implantes-dentales" -> "Implantes Dentales")
-  const title = resolvedParams.slug.split("-").map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
-  
+  const title = decodeURIComponent(resolvedParams.slug).split("-").map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
+
   return (
     <div className="pt-32 pb-20 container mx-auto px-4 md:px-6">
       <Link href="/#servicios" className="text-clinic-turquoise hover:text-clinic-navy font-medium text-sm mb-8 inline-flex items-center gap-2">
@@ -15,7 +15,7 @@ export default async function Servicio({ params }: { params: Promise<{ slug: str
         </svg>
         Volver a Especialidades
       </Link>
-      
+
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <div>
           <h1 className="heading-primary mb-6">{title}</h1>
@@ -36,17 +36,17 @@ export default async function Servicio({ params }: { params: Promise<{ slug: str
               <span>Resultados garantizados y seguimiento continuo</span>
             </li>
           </ul>
-          
+
           <button className="bg-clinic-navy hover:bg-clinic-turquoise text-white px-8 py-3.5 rounded-full font-bold text-lg transition-all duration-300 shadow-xl w-full sm:w-auto">
             Agendar cita para {title}
           </button>
         </div>
-        
+
         <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl">
-          <Image 
-            src="/cita-dental-dentista.webp" 
-            alt={`Tratamiento de ${title}`} 
-            fill 
+          <Image
+            src="/cita-dental-dentista.webp"
+            alt={`Tratamiento de ${title}`}
+            fill
             className="object-cover"
           />
         </div>
