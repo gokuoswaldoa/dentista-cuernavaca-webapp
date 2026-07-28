@@ -11,8 +11,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Dentista Cuernavaca Dra. Anita Armada | Clínica Dental",
-  description: "Clínica dental de la Dra. Anita Armada en Cuernavaca. Profesionales en Ortodoncia, Implantes y Odontopediatría. Agenda tu cita hoy.",
+  title: "DentaOswa | Clínica Dental del Dr. Oswaldo",
+  description: "Clínica dental del Dr. Oswaldo. Profesionales en Ortodoncia, Implantes y Odontopediatría. Agenda tu cita hoy.",
 };
 
 export default function RootLayout({

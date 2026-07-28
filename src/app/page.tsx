@@ -23,20 +23,20 @@ export default function Home() {
           <div className="max-w-2xl text-white">
             <div className="flex items-center gap-4 mb-6">
               <div className="relative w-20 h-20 md:w-28 md:h-28 shrink-0 drop-shadow-xl">
-                <Image
-                  src="/logo.webp"
-                  alt="Logo Dentista Cuernavaca Dra. Anita Armada"
-                  fill
-                  className="object-contain"
+                <Image 
+                  src="/logo.svg" 
+                  alt="Logo DentaOswa" 
+                  fill 
+                  className="object-contain filter brightness-0 invert"
                   priority
                 />
               </div>
               <div className="flex flex-col">
                 <span className="font-bold text-white leading-tight text-xl md:text-3xl drop-shadow-md">
-                  Dentista Cuernavaca:
+                  Dr. Oswaldo
                 </span>
                 <span className="text-clinic-cyan font-medium text-sm md:text-lg drop-shadow-md">
-                  Dra. Anita Armada
+                  Cirujano Dentista
                 </span>
               </div>
             </div>
@@ -130,7 +130,7 @@ export default function Home() {
               <div className="relative aspect-square max-w-md mx-auto rounded-full overflow-hidden border-8 border-clinic-cyan shadow-2xl">
                 <Image
                   src="/descarga (1).webp"
-                  alt="Dra. Anita Armada"
+                  alt="Dr. Oswaldo"
                   fill
                   className="object-cover"
                 />
@@ -140,9 +140,9 @@ export default function Home() {
             </div>
             <div className="w-full lg:w-1/2">
               <span className="text-clinic-turquoise font-bold tracking-wider uppercase text-sm mb-2 block">Experiencia y Calidez</span>
-              <h2 className="heading-secondary mb-6">Conoce a la Dra. Anita Armada</h2>
+              <h2 className="heading-secondary mb-6">Conoce al Dr. Oswaldo</h2>
               <p className="text-clinic-slate mb-4 leading-relaxed">
-                Con más de 15 años de experiencia transformando sonrisas, la Dra. Anita Armada se ha posicionado como un referente en odontología integral en Cuernavaca. Su enfoque se centra en brindar tratamientos indoloros en un ambiente donde los pacientes se sienten escuchados y seguros.
+                Con más de 15 años de experiencia transformando sonrisas, el Dr. Oswaldo se ha posicionado como un referente en odontología integral en Cuernavaca. Su enfoque se centra en brindar tratamientos indoloros en un ambiente donde los pacientes se sienten escuchados y seguros.
               </p>
               <p className="text-clinic-slate mb-8 leading-relaxed">
                 "Mi misión es demostrar que ir al dentista puede ser una experiencia relajante y positiva. Trabajamos bajo los más estrictos protocolos de esterilización para tu total tranquilidad."
@@ -201,7 +201,7 @@ export default function Home() {
                     </svg>
                   ))}
                 </div>
-                <p className="text-clinic-slate italic mb-6">"Excelente trato y profesionalismo. Tenía mucho miedo de ir al dentista pero la Dra. Anita me explicó todo con mucha paciencia. Las instalaciones están impecables."</p>
+                <p className="text-clinic-slate italic mb-6">"Excelente trato y profesionalismo. Tenía mucho miedo de ir al dentista pero el Dr. Oswaldo me explicó todo con mucha paciencia. Las instalaciones están impecables."</p>
                 <div className="font-bold text-clinic-navy">- Paciente Feliz {i + 1}</div>
               </div>
             ))}

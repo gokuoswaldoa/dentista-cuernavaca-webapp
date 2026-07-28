@@ -26,17 +26,17 @@ export default function Navbar() {
           <Link href="/" className="flex items-center gap-3 md:gap-4">
             <div className="relative w-12 h-12 md:w-14 md:h-14">
               {/* Se aplica brightness-0 para que el logo blanco se vuelva negro/oscuro y contraste con el fondo blanco */}
-              {/*<Image
-                src="/logo.webp"
-                alt="Logo Dentista Cuernavaca Dra. Anita Armada"
+              <Image
+                src="/logo.svg"
+                alt="Logo DentaOswa"
                 fill
                 className="object-contain filter brightness-0"
                 priority
               />
             </div>
             <div className="flex flex-col">
-              {/* <span className="font-bold text-clinic-navy leading-tight text-lg md:text-xl">Dentista Cuernavaca:</span>*/}
-              {/* <span className="text-sm text-clinic-slate font-medium">Dra. Anita Armada</span>*/}
+              <span className="font-bold text-clinic-navy leading-tight text-lg md:text-xl">DentaOswa</span>
+              <span className="text-sm text-clinic-slate font-medium">Clínica del Dr. Oswaldo</span>
             </div>
           </Link>
 
@@ -45,7 +45,7 @@ export default function Navbar() {
               Servicios
             </Link>
             <Link href="#perfil" className="text-clinic-slate hover:text-clinic-turquoise transition-colors font-medium text-sm">
-              Dra. Anita
+              Dr. Oswaldo
             </Link>
             <Link href="#instalaciones" className="text-clinic-slate hover:text-clinic-turquoise transition-colors font-medium text-sm">
               Instalaciones
